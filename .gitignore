@@ -1,0 +1,7 @@
+node_modules
+dist
+# Fetched / copied by scripts/setup.mjs (runs on npm install and npm run dev)
+public/models
+
+# Private test photos for the multi-photo experiment (real houses): never commit or publish
+captures
